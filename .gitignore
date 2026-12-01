@@ -31,6 +31,7 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
 
 # typescript
@@ -41,3 +42,13 @@ example
 # generated native folders
 /ios
 /android
+
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/models/
+
+# Local IDE / agent / verification artifacts
+.claude/
+.vscode/
+.expo-verify-*/
